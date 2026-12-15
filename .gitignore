@@ -1,0 +1,5 @@
+matrix_engine
+matrix_engine.exe
+*.o
+*.out
+.vscode/
